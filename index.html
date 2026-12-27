@@ -4,7 +4,7 @@
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UK Maternity Pay Calculator 2025 – SMP & Maternity Allowance | Tabutility</title>
+  <title>UK Maternity Pay Calculator 2026/27 – SMP & Maternity Allowance | Tabutility</title>
   <meta name="description" content="Free UK maternity pay calculator. Calculate Statutory Maternity Pay (SMP), total maternity income, return to work date and full weekly breakdown for 2024/25." />
   <meta name="keywords" content="maternity pay calculator UK, SMP calculator, statutory maternity pay, maternity allowance calculator, maternity leave pay 2024" />
   <link rel="canonical" href="https://uk-maternity-pay.tabutility.com/" />
@@ -14,7 +14,7 @@
   <script defer src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
   <script defer src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   <style>*{margin:0;padding:0;box-sizing:border-box;}body{background:#fdf2f8;}.site-nav{background:#1a1a2e;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;}.site-nav a{color:#a5b4fc;text-decoration:none;font-size:14px;font-family:'Segoe UI',Arial,sans-serif;}.nav-brand{color:#fff;font-weight:700;font-size:16px;font-family:'Segoe UI',Arial,sans-serif;}#ad-top,#ad-bottom{text-align:center;padding:4px;background:#fff;}</style>
-  <meta property="og:title" content="UK Maternity Pay Calculator 2025 – SMP & Maternity Allowance | Tabutility"/>
+  <meta property="og:title" content="UK Maternity Pay Calculator 2026/27 – SMP & Maternity Allowance | Tabutility"/>
   <meta property="og:description" content="Free UK maternity pay calculator. Calculate Statutory Maternity Pay (SMP), total maternity income, return to work date and full weekly breakdown for 2024/25."/>
   <meta property="og:url" content="https://uk-maternity-pay.tabutility.com/"/>
   <meta property="og:type" content="website"/>
@@ -24,7 +24,7 @@
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:image" content="https://uk-maternity-pay.tabutility.com/og-image.png"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="UK Maternity Pay Calculator 2025 – SMP & Maternity Allowance | Tabutility"/>
+  <meta name="twitter:title" content="UK Maternity Pay Calculator 2026/27 – SMP & Maternity Allowance | Tabutility"/>
   <meta name="twitter:description" content="Free UK maternity pay calculator. Calculate Statutory Maternity Pay (SMP), total maternity income, return to work date and full weekly breakdown for 2024/25."/>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"UK Maternity Pay Calculator","description":"Statutory Maternity Pay week-by-week — SMP at £194.32/week, enhanced pay and leave planner.","url":"https://uk-maternity-pay.tabutility.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Tabutility","url":"https://tabutility.com"}}</script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
@@ -74,7 +74,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
     //<![CDATA[
     const { useState } = React;
 
-    const SMP_FLAT_RATE = 194.32; // 2025/26 — source: gov.uk
+    const SMP_FLAT_RATE = 194.32; // 2026/27 — source: gov.uk
     const SMP_WEEKS = 39;
     const HIGHER_RATE_WEEKS = 6;
     const FLAT_RATE_WEEKS = 33;
@@ -91,7 +91,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
 
     function App() {
       const [weeklyPay, setWeeklyPay] = useState("600");
-      const [startDate, setStartDate] = useState("2025-09-01");
+      const [startDate, setStartDate] = useState("2027-02-01");
       const [additionalOccupational, setAdditionalOccupational] = useState("0");
       const [leaveWeeks, setLeaveWeeks] = useState("52");
       const [result, setResult] = useState(null);
@@ -142,7 +142,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
             <div style={{ textAlign:"center", marginBottom:32 }}>
               <div style={{ fontSize:48, marginBottom:8 }}>🤱</div>
               <h1 style={{ margin:0, fontSize:32, fontWeight:800, color:"#1a1a2e" }}>UK Maternity Pay Calculator</h1>
-              <p style={{ margin:"8px 0 0", color:"#555", fontSize:16 }}>Statutory Maternity Pay (SMP) — 2024/25 rates</p>
+              <p style={{ margin:"8px 0 0", color:"#555", fontSize:16 }}>Statutory Maternity Pay (SMP) — 2026/27 rates</p>
             </div>
 
             <div style={{ background:"#fff", borderRadius:16, padding:28, boxShadow:"0 4px 24px rgba(0,0,0,0.08)", marginBottom:24 }}>
@@ -231,7 +231,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
                   ))}
                   <div style={{ marginTop:20, padding:14, background:"#fdf2f8", borderRadius:10 }}>
                     <div style={{ fontSize:13, fontWeight:600, color:"#db2777", marginBottom:6 }}>Eligibility checklist</div>
-                    {["Employed by employer for 26+ weeks before 15th week before due date","Earning on average at least £123/week (Lower Earnings Limit)","Given correct notice to employer"].map((item,i)=>(
+                    {["Employed by employer for 26+ weeks before 15th week before due date","Earning on average at least £129/week (Lower Earnings Limit)","Given correct notice to employer"].map((item,i)=>(
                       <div key={i} style={{ fontSize:12, color:"#555", marginBottom:4 }}>✅ {item}</div>
                     ))}
                   </div>
@@ -342,16 +342,16 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
     <div style="max-width:860px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;line-height:1.7;">
       <h2 style="font-size:2rem;font-weight:700;color:#f1f5f9;margin-bottom:24px;">How to Use the UK Maternity Pay Calculator</h2>
       <p style="margin-bottom:16px;color:#cbd5e1;">The UK Maternity Pay Calculator produces a week-by-week breakdown of your Statutory Maternity Pay (SMP), showing what you'll receive during each phase of your 39-week SMP entitlement. It also handles enhanced maternity pay if your employer offers a better deal.</p>
-      <p style="margin-bottom:16px;color:#cbd5e1;">SMP is paid in two phases: the first 6 weeks at 90% of your average weekly earnings, then 33 weeks at the flat SMP rate (£184.03/week in 2024/25, rising to £187.18/week in 2025/26). Enter your average weekly earnings and any enhanced pay terms to see your full maternity payment schedule.</p>
-      <p style="margin-bottom:16px;color:#cbd5e1;">A critical nuance is eligibility: you must have worked for your employer for 26 weeks before the 15th week before your due date (the 'qualifying week') and earn at least £123/week. If you don't qualify for SMP, you may still be entitled to Maternity Allowance from the government, payable at the same rate for up to 39 weeks.</p>
+      <p style="margin-bottom:16px;color:#cbd5e1;">SMP is paid in two phases: the first 6 weeks at 90% of your average weekly earnings, then 33 weeks at the flat SMP rate (£194.32/week in 2026/27). Enter your average weekly earnings and any enhanced pay terms to see your full maternity payment schedule.</p>
+      <p style="margin-bottom:16px;color:#cbd5e1;">A critical nuance is eligibility: you must have worked for your employer for 26 weeks before the 15th week before your due date (the 'qualifying week') and earn at least £129/week. If you don't qualify for SMP, you may still be entitled to Maternity Allowance from the government, payable at the same rate for up to 39 weeks.</p>
 
       <div style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:28px;margin:32px 0;">
         <h3 style="font-size:1.2rem;font-weight:600;color:#f1f5f9;margin-bottom:16px;">📊 Worked Example</h3>
-        <p style="color:#94a3b8;margin:0 0 12px;">Average weekly earnings £600 (£31,200/year), standard SMP 2025/26:</p>
+        <p style="color:#94a3b8;margin:0 0 12px;">Average weekly earnings £600 (£31,200/year), standard SMP 2026/27:</p>
         <ul style="list-style:none;padding:0;margin:0;color:#cbd5e1;">
           <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Weeks 1–6 (90%): <strong style="color:#34d399;">£540/week = £3,240 total</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Weeks 7–39 (flat rate): <strong style="color:#34d399;">£187.18/week = £6,175 total</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Total SMP: <strong style="color:#34d399;">£9,415 over 39 weeks</strong></li>
+          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Weeks 7–39 (flat rate): <strong style="color:#34d399;">£194.32/week = £6,413 total</strong></li>
+          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Total SMP: <strong style="color:#34d399;">£9,653 over 39 weeks</strong></li>
           <li style="padding:6px 0;">Additional 13 weeks unpaid leave also available</li>
         </ul>
       </div>
@@ -369,7 +369,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
       <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 24px;">Frequently Asked Questions</h3>
       <div style="margin-bottom:24px;">
         <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">How long does Statutory Maternity Pay last?</h4>
-        <p style="color:#cbd5e1;margin:0;">SMP is paid for up to 39 weeks. The first 6 weeks are paid at 90% of average weekly earnings. The remaining 33 weeks are paid at the lower of 90% of average weekly earnings or the SMP flat rate (£187.18/week in 2025/26). You can take a further 13 weeks of unpaid Maternity Leave after SMP ends.</p>
+        <p style="color:#cbd5e1;margin:0;">SMP is paid for up to 39 weeks. The first 6 weeks are paid at 90% of average weekly earnings. The remaining 33 weeks are paid at the lower of 90% of average weekly earnings or the SMP flat rate (£194.32/week in 2026/27). You can take a further 13 weeks of unpaid Maternity Leave after SMP ends.</p>
       </div>
       <div style="margin-bottom:24px;">
         <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">Do I have to repay SMP if I don't return to work?</h4>
@@ -399,7 +399,7 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
       "name": "How long does Statutory Maternity Pay last?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SMP is paid for up to 39 weeks. The first 6 weeks are paid at 90% of average weekly earnings. The remaining 33 weeks are paid at the lower of 90% of average weekly earnings or the SMP flat rate (£187.18/week in 2025/26). You can take a further 13 weeks of unpaid Maternity Leave after SMP ends."
+        "text": "SMP is paid for up to 39 weeks. The first 6 weeks are paid at 90% of average weekly earnings. The remaining 33 weeks are paid at the lower of 90% of average weekly earnings or the SMP flat rate (£194.32/week in 2026/27). You can take a further 13 weeks of unpaid Maternity Leave after SMP ends."
       }
     },
     {
